@@ -4,28 +4,116 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact</title>
+
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      text-align: center;
-      padding: 2rem;
-      background: #f9f9f9;
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --subtext: #6e6e73;
+      --blue: #0071e3;
+      --gray: #e8e8ed;
+      --whatsapp: #25D366;
     }
-    a {
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                   "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 2rem;
+      border-radius: 22px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      max-width: 360px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      margin: 0 0 1.6rem;
+      color: var(--subtext);
+      font-size: 0.95rem;
+    }
+
+    a.button {
       display: block;
-      margin: 1rem 0;
-      font-size: 1.2rem;
       text-decoration: none;
+      margin: 0.55rem 0;
+      padding: 0.9rem;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: white;
+      background: var(--blue);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    a.button.secondary {
+      background: var(--gray);
+      color: var(--text);
+    }
+
+    a.button.whatsapp {
+      background: var(--whatsapp);
+      color: white;
+    }
+
+    a.button:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    footer {
+      margin-top: 1.6rem;
+      font-size: 0.75rem;
+      color: var(--subtext);
     }
   </style>
 </head>
+
 <body>
+  <div class="card">
+    <h1>Property Maintenance</h1>
+    <p class="subtitle">Handyman</p>
 
-  <h1>Costel Voineag</h1>
+    <a class="button" href="contact.vcf">💾 Save Contact</a>
 
-  <a href="tel:+447483884781">📞 +44 7483 884781</a>
-  <a href="mailto:help4house@hotmail.com">✉️ help4house@hotmail.com</a>
-  <a href="https://tr.co/costel-v">🔗 Professional Profile</a>
+    <a class="button" href="tel:+447483884781">📞 Call</a>
 
+    <a class="button whatsapp"
+       href="https://wa.me/447483884781"
+       target="_blank">
+       💬 WhatsApp
+    </a>
+
+    <a class="button secondary" href="mailto:help4house@email.com">
+      ✉️ Email
+    </a>
+
+    <a class="button secondary"
+       href="https://tr.co/costel-v"
+       target="_blank">
+       🔗 Professional Profile
+    </a>
+
+    <footer>
+      © 2025
+    </footer>
+  </div>
 </body>
 </html>
